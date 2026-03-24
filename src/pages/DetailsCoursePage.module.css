@@ -1,0 +1,24 @@
+.detailsCoursePageContainer {
+  padding-bottom: 200px;
+}
+
+.sectionHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sectionMeta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.sectionMeta > span {
+  font-size: 0.8em;
+  background-color: #fdf0d5;
+  padding: 6px;
+  border-radius: 50px;
+  box-shadow: 0.2px 0.4px 1.6px rgba(0, 48, 73, 0.3);
+}

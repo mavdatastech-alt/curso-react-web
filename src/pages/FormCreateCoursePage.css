@@ -1,0 +1,41 @@
+.lblForm {
+  display: flex;
+  gap: 5px;
+  padding: 5px 20px;
+}
+
+.lblForm > input,
+.lblForm > select,
+.lblForm > textarea {
+  flex-grow: 1;
+}
+
+.divInputContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+.divInputContainer > p {
+  flex-grow: 1;
+}
+
+.divInputContainerOptions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+.form_create_course_container {
+  padding-bottom: 140px;
+}
+
+.form_create_course_line {
+  padding: 10px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.form_create_course_line > hr {
+  width: 80vw;
+  border: 1px solid #dee2e6;
+}
